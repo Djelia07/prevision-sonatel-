@@ -1,0 +1,7 @@
+étape,correction
+1-2. Sélection et contrôle,"3055 lignes Sonatel du 2015-01-02 au 2026-11-06 ; aucun doublon, aucun cours manquant ou nul."
+3. Séances recopiées,102 dates retirées ; il reste 2953 séances réelles.
+4. Fractionnement,le 2026-10-26 (1 pour 10) : 2943 séances ajustées.
+5. Dividendes,"8 jours de détachement marqués : ['2019-05-10', '2020-05-18', '2021-05-12', '2022-05-16', '2023-05-15', '2024-05-15', '2025-05-20', '2026-05-22']"
+5. Dividendes,ATTENTION : les dates 2015-2018 ne sont pas encore complétées.
+6. Rendement,rendement calculé pour 2952 séances.
